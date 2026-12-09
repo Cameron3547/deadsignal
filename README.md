@@ -22,6 +22,10 @@ Choose **New Story** at the title screen. Existing campaigns require confirmatio
 
 Choose from eight weapons across primary, sidearm and support slots. Primary optics, extended magazines and muzzle attachments change weapon characteristics. Customize jacket, trousers, skin tone, headgear and armour. Light armour improves mobility; heavy armour trades movement for protection. Choices are saved locally in your browser.
 
+## ambient soundtrack
+
+The original procedural soundtrack plays in both story and survival modes. Soft minor-key drones and sparse synth notes accompany exploration, a low rhythmic pulse builds during nearby combat and relay defence, and music becomes quieter during Field Link dialogue and pause screens. Music is generated with Web Audio, not external recordings. Browser audio starts after the first click or key press. Main-menu and pause-menu music volume and on/off controls persist locally; the main-menu SFX switch is independent. The music fades out when the browser tab is hidden.
+
 ## active reload
 
 Press R to start a reload. Press R again when the white marker is in the gold zone for a perfect reload or pale green zone for a good reload. A mistimed second press adds a delay; skipping the second press completes a normal reload. Weapon switching cancels reloads.
