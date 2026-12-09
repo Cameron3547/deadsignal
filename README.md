@@ -1,10 +1,21 @@
-# dead signal — the last transmission
+# dead signal — the lost territories
 
-A standalone 3D third-person survival shooter with two modes: a six-chapter branching story campaign, The Last Transmission, and the original survival operation across a 1.35 km × 1.35 km procedural quarantine world.
+A standalone 3D third-person survival shooter with three modes across a 1.35 km × 1.35 km procedural quarantine world: The Lost Territories sandbox, the six-chapter The Last Transmission campaign, and the original Survival Operation.
 
 ## play
 
-Open `index.html` in a WebGL-capable desktop browser or use GitHub Pages. No build step or external libraries. Keep the bundled gunshots.js beside index.html for recorded gunfire; the game has a synthesized fallback.
+Open `index.html` in a WebGL-capable desktop browser or use GitHub Pages. No build step or external libraries. Keep `sandbox.js` and the bundled `gunshots.js` beside `index.html`; the game has a synthesized fallback.
+
+## sandbox mode — the lost territories
+
+Choose **New Sandbox** to start at the relay safehouse. **Continue Sandbox** restores the last saved expedition. The mode saves every 20 seconds during play, on exit and when you choose **Save Expedition** from the field pack. On death you can retry from the latest save.
+
+- **I** opens the field pack. Scavenge marked crates, eat, drink, craft bandages and use cleaning kits on the equipped firearm. Bites raise infection, heavy hits can cause bleeding and worn firearms can jam.
+- **E** opens workbenches and interacts with survivors, supplies and vehicles. Claim a safehouse to use its lockers, rest and place a barricade in front of you. Antibiotics can be mixed at the workbench.
+- **C** toggles crouch. Approach unaware infected from behind and press **X** for a silent takedown. **F** toggles the battery-powered flashlight. Rest at your safehouse to recharge it.
+- **M** shows safehouses, factions, distress signals, radio supply drops and utility trucks. Trade with the Free Settlers or the Cordon to gain reputation and unlock better prices. Bring a bandage or two cloth to the distress beacon to recruit Jules.
+- Press **E** near a truck to drive, **WASD** to control it and **E** to get out. Use the pack near a truck to refuel or repair it. Engines attract infected.
+- Time and weather change as you explore. Roaming groups and gunfire-driven hordes can overlap. Exploring safehouses and other landmarks, scavenging, crafting and completing encounters grant experience. Survival ranks increase pack capacity.
 
 ## story mode — the last transmission
 
@@ -54,7 +65,7 @@ Runners are faster than standard infected. Hostile human raiders patrol, detect 
 
 ## world
 
-The territory contains 81 procedurally generated terrain chunks, with forests, farms, industrial areas, quarry, suburbs and military installations. Nine marked locations include the three mission targets and extraction. Terrain streams around the player. The original survival operation is a single run; story mode has separate local checkpoints. Loadout/profile and survival best score also persist locally.
+The territory contains 81 procedurally generated terrain chunks, with forests, farms, industrial areas, quarry, suburbs and military installations. Nine marked locations include the three mission targets and extraction. Terrain streams around the player. The original survival operation is a single run. Story checkpoints and sandbox expeditions save independently. Loadout/profile and survival best score also persist locally.
 
 ## GitHub Pages
 
