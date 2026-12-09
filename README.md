@@ -18,11 +18,17 @@ Press R to start a reload. Press R again when the white marker is in the gold zo
 
 - WASD: move; mouse: look
 - Left click: fire; right click: aim
-- Shift: sprint; Space: dodge
+- Shift: sprint; Space: jump / vault; Ctrl: dodge
 - R: reload / active reload timing
 - E: interact; Q: heal; G: grenade
 - 1–3: weapons
 - M: world map (pauses play); Esc: pause/release mouse
+
+## traversal and threats
+
+Press Space in open ground to jump or while approaching a low fence to vault. Jumping, vaulting and landing can alert nearby infected through sound or sight. Both actions consume stamina. Ctrl performs a dodge on the ground. Low fences block ordinary movement, with openings for navigation.
+
+Runners are faster than standard infected. Hostile human raiders patrol, detect the player, fire ranged weapons when they have a clear line of sight, reload and drop supplies when defeated. Raider gunfire can also draw infected toward the raider. Yellow radar contacts indicate raiders.
 
 ## world
 
