@@ -1,10 +1,22 @@
-# dead signal — the lost territories
+# dead signal — the last transmission
 
-A standalone 3D third-person survival shooter. Cross a 1.35 km × 1.35 km procedural quarantine world, gather three power cells, activate the central relay, survive the horde and reach Eagle extraction.
+A standalone 3D third-person survival shooter with two modes: a six-chapter branching story campaign, The Last Transmission, and the original survival operation across a 1.35 km × 1.35 km procedural quarantine world.
 
 ## play
 
 Open `index.html` in a WebGL-capable desktop browser or use GitHub Pages. No build step, downloads or external libraries.
+
+## story mode — the last transmission
+
+Choose **New Story** at the title screen. Existing campaigns require confirmation before replacement. Follow the objective marker and press E near named characters or mission items; dialogue pauses gameplay and choices have consequences.
+
+- Six chapters: The Last Voice, Do No Harm, The Price of Safety, Blackridge, The Last Transmission, The Last Flight.
+- Rescue a medic and escort her to a refuge, or abandon her and recover supplies. If she dies, the campaign continues with that consequence.
+- Decide whether to ally with the Cordon or prioritize civilians. The alliance costs medicine but gives supplies and reduces the final relay defence duration and enemy pressure.
+- Secure the archives, retrieve evidence, and choose between a public transmission and a military extraction code.
+- Defend the relay while within 28 metres, then reach Eagle extraction. Choices unlock different final decisions and four narrative outcomes.
+- Checkpoints save locally after objectives and decisions, including equipment, inventory, campaign flags and journal. **Continue Story** restores the last checkpoint, not the precise moment you quit. On death, use **Retry Checkpoint**. A completed campaign clears its active checkpoint.
+- Choose **Survival Operation** to play the original three-power-cell mission independently of the campaign.
 
 ## loadouts and operative
 
@@ -32,7 +44,7 @@ Runners are faster than standard infected. Hostile human raiders patrol, detect 
 
 ## world
 
-The territory contains 81 procedurally generated terrain chunks, with forests, farms, industrial areas, quarry, suburbs and military installations. Nine marked locations include the three mission targets and extraction. Terrain streams around the player. The campaign is a single run; only the loadout/profile and best score persist locally.
+The territory contains 81 procedurally generated terrain chunks, with forests, farms, industrial areas, quarry, suburbs and military installations. Nine marked locations include the three mission targets and extraction. Terrain streams around the player. The original survival operation is a single run; story mode has separate local checkpoints. Loadout/profile and survival best score also persist locally.
 
 ## GitHub Pages
 
