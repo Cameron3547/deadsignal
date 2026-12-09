@@ -1,18 +1,33 @@
-# dead signal — quarantine protocol
+# dead signal — the lost territories
 
-a standalone 3d third-person survival shooter.
+A standalone 3D third-person survival shooter. Cross a 1.35 km × 1.35 km procedural quarantine world, gather three power cells, activate the central relay, survive the horde and reach Eagle extraction.
 
 ## play
 
-Open `index.html` in a WebGL-capable desktop browser. No build step or external dependencies.
+Open `index.html` in a WebGL-capable desktop browser or use GitHub Pages. No build step, downloads or external libraries.
 
-## GitHub Pages
+## loadouts and operative
 
-1. Upload `index.html` and `README.md` to the root of your repository.
-2. Open Settings → Pages.
-3. Select Deploy from a branch, choose `main` and `/ (root)`, then Save.
-4. Open the URL shown in Pages once deployment completes.
+Choose from eight weapons across primary, sidearm and support slots. Primary optics, extended magazines and muzzle attachments change weapon characteristics. Customize jacket, trousers, skin tone, headgear and armour. Light armour improves mobility; heavy armour trades movement for protection. Choices are saved locally in your browser.
+
+## active reload
+
+Press R to start a reload. Press R again when the white marker is in the gold zone for a perfect reload or pale green zone for a good reload. A mistimed second press adds a delay; skipping the second press completes a normal reload. Weapon switching cancels reloads.
 
 ## controls
 
-WASD: move · Mouse: look · Left click: fire · Right click: aim · Shift: sprint · Space: dodge · R: reload · E: interact · Q: heal · G: grenade · 1–3: weapons · Esc: release mouse/pause.
+- WASD: move; mouse: look
+- Left click: fire; right click: aim
+- Shift: sprint; Space: dodge
+- R: reload / active reload timing
+- E: interact; Q: heal; G: grenade
+- 1–3: weapons
+- M: world map (pauses play); Esc: pause/release mouse
+
+## world
+
+The territory contains 81 procedurally generated terrain chunks, with forests, farms, industrial areas, quarry, suburbs and military installations. Nine marked locations include the three mission targets and extraction. Terrain streams around the player. The campaign is a single run; only the loadout/profile and best score persist locally.
+
+## GitHub Pages
+
+Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
