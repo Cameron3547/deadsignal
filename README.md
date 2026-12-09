@@ -26,6 +26,12 @@ Choose from eight weapons across primary, sidearm and support slots. Primary opt
 
 The original procedural soundtrack plays in both story and survival modes. Soft minor-key drones and sparse synth notes accompany exploration, a low rhythmic pulse builds during nearby combat and relay defence, and music becomes quieter during Field Link dialogue and pause screens. Music is generated with Web Audio, not external recordings. Browser audio starts after the first click or key press. Main-menu and pause-menu music volume and on/off controls persist locally; the main-menu SFX switch is independent. The music fades out when the browser tab is hidden.
 
+## melee and noise
+
+Choose a field knife, baseball bat or fire axe in the loadout screen, select it with 4 and swing with the left mouse button. Melee uses stamina, requires range and a clear attack arc, and can stagger enemies. The knife is fast, the bat can hit multiple targets, and the axe is powerful but slow. Melee alerts infected only at close range without increasing the gunfire threat meter.
+
+Gunshots alert infected at different distances according to weapon type. Repeated shots and grenade blasts raise the noise meter; high noise can summon additional infected in staggered groups. Suppressed firearms still make noise, but have a much smaller detection radius and slower threat buildup. The meter gradually decays when quiet. Raider gunfire can also attract nearby infected. The game generates original distinct gunshot sounds using Web Audio.
+
 ## active reload
 
 Press R to start a reload. Press R again when the white marker is in the gold zone for a perfect reload or pale green zone for a good reload. A mistimed second press adds a delay; skipping the second press completes a normal reload. Weapon switching cancels reloads.
@@ -37,7 +43,7 @@ Press R to start a reload. Press R again when the white marker is in the gold zo
 - Shift: sprint; Space: jump / vault; Ctrl: dodge
 - R: reload / active reload timing
 - E: interact; Q: heal; G: grenade
-- 1–3: weapons
+- 1–4: weapons (4: melee)
 - M: world map (pauses play); Esc: pause/release mouse
 
 ## traversal and threats
