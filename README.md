@@ -4,7 +4,7 @@ A standalone 3D third-person survival shooter with two modes: a six-chapter bran
 
 ## play
 
-Open `index.html` in a WebGL-capable desktop browser or use GitHub Pages. No build step, downloads or external libraries.
+Open `index.html` in a WebGL-capable desktop browser or use GitHub Pages. No build step or external libraries. Keep the bundled gunshots.js beside index.html for recorded gunfire; the game has a synthesized fallback.
 
 ## story mode — the last transmission
 
@@ -30,7 +30,7 @@ The original procedural soundtrack plays in both story and survival modes. Soft 
 
 Choose a field knife, baseball bat or fire axe in the loadout screen, select it with 4 and swing with the left mouse button. Melee uses stamina, requires range and a clear attack arc, and can stagger enemies. The knife is fast, the bat can hit multiple targets, and the axe is powerful but slow. Melee alerts infected only at close range without increasing the gunfire threat meter.
 
-Gunshots alert infected at different distances according to weapon type. Repeated shots and grenade blasts raise the noise meter; high noise can summon additional infected in staggered groups. Suppressed firearms still make noise, but have a much smaller detection radius and slower threat buildup. The meter gradually decays when quiet. Raider gunfire can also attract nearby infected. The game generates original distinct gunshot sounds using Web Audio.
+Gunshots alert infected at different distances according to weapon type. Repeated shots and grenade blasts raise the noise meter and sustain a regional horde director. It sends repeated groups while the noise pressure remains high, replacing defeated infected up to the active enemy cap (48 recruit, 64 survivor, 80 nightmare). Quiet eventually reduces the pressure; moving far enough away from the noise source also ends that local event. Thin fence edges now block navigation links, helping enemies find routes around them. Suppressed firearms still make noise, but have a much smaller detection radius and slower threat buildup. The meter gradually decays when quiet. Raider gunfire can also attract nearby infected. Gunshots now use six locally bundled real recorded sound effects from The Free Firearm Sound Library (CC0), with weapon-specific playback variation, distance filtering and suppression effects. The earlier synthesized sounds remain as an offline fallback if the sample asset is unavailable.
 
 ## active reload
 
@@ -59,3 +59,7 @@ The territory contains 81 procedurally generated terrain chunks, with forests, f
 ## GitHub Pages
 
 Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
+
+## audio credits
+
+Real firearm recordings: The Free Firearm Sound Library by Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney, licensed CC0. Source: https://lpc.opengameart.org/content/the-free-firearm-sound-library . Files obtained from https://github.com/petroulacl/fps-asset-kit/tree/main/sfx/firearm_sfx and trimmed and converted to mono 32 kHz PCM for browser playback. The ambient score remains the original procedural Dead Signal soundtrack.
